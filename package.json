@@ -1,0 +1,9 @@
+{
+  "name": "bounty-wallet-monitor",
+  "version": "1.0.0",
+  "description": "Agent wallet health monitor with multi-wallet tracking, configurable alerts, webhook notifications, and dashboard",
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "dependencies": {}
+}
